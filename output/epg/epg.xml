@@ -1,101 +1,8 @@
 <?xml version="1.0" ?>
-<tv date="20261207233847 +0800">
+<tv date="20261210003721 +0800">
 	<channel id="CHC动作电影">
 		<display-name lang="zh">CHC动作电影</display-name>
 	</channel>
-	<programme channel="CHC动作电影" start="20261202000000 +0800" stop="20261202004500 +0800">
-		<title lang="zh">精彩呈现</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261202004500 +0800" stop="20261202022000 +0800">
-		<title lang="zh">警魂之命悬一线</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261202022000 +0800" stop="20261202034500 +0800">
-		<title lang="zh">武松</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261202034500 +0800" stop="20261202051500 +0800">
-		<title lang="zh">侠僧探案传奇聚义钱庄</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261202051500 +0800" stop="20261202070000 +0800">
-		<title lang="zh">杀掉那个魔术师</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261202070000 +0800" stop="20261202084000 +0800">
-		<title lang="zh">羞羞的铁拳</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261202084000 +0800" stop="20261202102000 +0800">
-		<title lang="zh">红衣刺客</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261202102000 +0800" stop="20261202115000 +0800">
-		<title lang="zh">黄飞鸿之王者无敌</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261202115000 +0800" stop="20261202133500 +0800">
-		<title lang="zh">来自南方的北方捕快</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261202133500 +0800" stop="20261202150500 +0800">
-		<title lang="zh">战火归途</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261202150500 +0800" stop="20261202170000 +0800">
-		<title lang="zh">危城</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261202170000 +0800" stop="20261202190500 +0800">
-		<title lang="zh">镖人风起大漠</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261202190500 +0800" stop="20261202203000 +0800">
-		<title lang="zh">冰封侠时空行者</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261202203000 +0800" stop="20261202220000 +0800">
-		<title lang="zh">枪手</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261202220000 +0800" stop="20261202235000 +0800">
-		<title lang="zh">龙之战</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261202235000 +0800" stop="20261202235900 +0800">
-		<title lang="zh">绝命营地</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261203000000 +0800" stop="20261203014000 +0800">
-		<title lang="zh">精彩呈现</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261203014000 +0800" stop="20261203031500 +0800">
-		<title lang="zh">黄金搭档千金杀手</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261203031500 +0800" stop="20261203050000 +0800">
-		<title lang="zh">天才计划</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261203050000 +0800" stop="20261203062500 +0800">
-		<title lang="zh">许世友出拳</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261203062500 +0800" stop="20261203080500 +0800">
-		<title lang="zh">少林小子</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261203080500 +0800" stop="20261203095000 +0800">
-		<title lang="zh">环太平洋雷霆再起</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261203095000 +0800" stop="20261203114000 +0800">
-		<title lang="zh">烽火天龙山</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261203114000 +0800" stop="20261203132000 +0800">
-		<title lang="zh">功夫之王</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261203132000 +0800" stop="20261203145500 +0800">
-		<title lang="zh">陆小凤传奇之幽灵山庄</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261203145500 +0800" stop="20261203164000 +0800">
-		<title lang="zh">异界</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261203164000 +0800" stop="20261203185000 +0800">
-		<title lang="zh">王牌特工2黄金圈</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261203185000 +0800" stop="20261203203000 +0800">
-		<title lang="zh">林则徐</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261203203000 +0800" stop="20261203220500 +0800">
-		<title lang="zh">特警云豹</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261203220500 +0800" stop="20261203233000 +0800">
-		<title lang="zh">浣花洗剑</title>
-	</programme>
-	<programme channel="CHC动作电影" start="20261203233000 +0800" stop="20261203235900 +0800">
-		<title lang="zh">藏剑山庄</title>
-	</programme>
 	<programme channel="CHC动作电影" start="20261204000000 +0800" stop="20261204010000 +0800">
 		<title lang="zh">精彩呈现</title>
 	</programme>
@@ -276,90 +183,150 @@
 	<programme channel="CHC动作电影" start="20261207220000 +0800" stop="20261207235900 +0800">
 		<title lang="zh">沙丘</title>
 	</programme>
+	<programme channel="CHC动作电影" start="20261208000000 +0800" stop="20261208003000 +0800">
+		<title lang="zh">精彩呈现</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261208003000 +0800" stop="20261208021000 +0800">
+		<title lang="zh">维和防暴队</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261208021000 +0800" stop="20261208034500 +0800">
+		<title lang="zh">女神捕之孽缘</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261208034500 +0800" stop="20261208051500 +0800">
+		<title lang="zh">新冷血十三鹰</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261208051500 +0800" stop="20261208064500 +0800">
+		<title lang="zh">尖刀班</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261208064500 +0800" stop="20261208081500 +0800">
+		<title lang="zh">东北警察故事(2)</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261208081500 +0800" stop="20261208094500 +0800">
+		<title lang="zh">枪手</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261208094500 +0800" stop="20261208112000 +0800">
+		<title lang="zh">侠盗鲁平</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261208112000 +0800" stop="20261208132000 +0800">
+		<title lang="zh">侏罗纪公园失落的世界</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261208132000 +0800" stop="20261208145500 +0800">
+		<title lang="zh">扫毒风暴</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261208145500 +0800" stop="20261208163500 +0800">
+		<title lang="zh">缉枪</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261208163500 +0800" stop="20261208184000 +0800">
+		<title lang="zh">七七事变</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261208184000 +0800" stop="20261208203000 +0800">
+		<title lang="zh">雷神</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261208203000 +0800" stop="20261208215500 +0800">
+		<title lang="zh">陈漫远奔袭会宁</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261208215500 +0800" stop="20261208235900 +0800">
+		<title lang="zh">珍珠港</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261209000000 +0800" stop="20261209005000 +0800">
+		<title lang="zh">精彩呈现</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261209005000 +0800" stop="20261209023000 +0800">
+		<title lang="zh">残缺</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261209023000 +0800" stop="20261209040000 +0800">
+		<title lang="zh">八极拳王</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261209040000 +0800" stop="20261209053000 +0800">
+		<title lang="zh">黄河大侠</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261209053000 +0800" stop="20261209071000 +0800">
+		<title lang="zh">缉毒战</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261209071000 +0800" stop="20261209084000 +0800">
+		<title lang="zh">军列杀出重围</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261209084000 +0800" stop="20261209104500 +0800">
+		<title lang="zh">镖人风起大漠</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261209104500 +0800" stop="20261209123000 +0800">
+		<title lang="zh">忠烈杨家将</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261209123000 +0800" stop="20261209135500 +0800">
+		<title lang="zh">女侠旋风腿</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261209135500 +0800" stop="20261209152000 +0800">
+		<title lang="zh">侠捕</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261209152000 +0800" stop="20261209170500 +0800">
+		<title lang="zh">来自南方的北方捕快</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261209170500 +0800" stop="20261209185000 +0800">
+		<title lang="zh">十万火急</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261209185000 +0800" stop="20261209203000 +0800">
+		<title lang="zh">丽人保镖之IT狂人</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261209203000 +0800" stop="20261209220000 +0800">
+		<title lang="zh">胡奇才决战新开岭</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261209220000 +0800" stop="20261209235900 +0800">
+		<title lang="zh">狮王争霸黄飞鸿之三</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210000000 +0800" stop="20261210000500 +0800">
+		<title lang="zh">精彩呈现</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210000500 +0800" stop="20261210013500 +0800">
+		<title lang="zh">赤子威龙</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210013500 +0800" stop="20261210030000 +0800">
+		<title lang="zh">侏罗纪公园(3)</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210030000 +0800" stop="20261210043500 +0800">
+		<title lang="zh">神勇投弹手</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210043500 +0800" stop="20261210061000 +0800">
+		<title lang="zh">神枪决</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210061000 +0800" stop="20261210073500 +0800">
+		<title lang="zh">浣花洗剑</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210073500 +0800" stop="20261210091500 +0800">
+		<title lang="zh">维和防暴队</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210091500 +0800" stop="20261210104500 +0800">
+		<title lang="zh">乌龙大侠</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210104500 +0800" stop="20261210122000 +0800">
+		<title lang="zh">押上刑场</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210122000 +0800" stop="20261210135000 +0800">
+		<title lang="zh">无相剑</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210135000 +0800" stop="20261210152000 +0800">
+		<title lang="zh">火线干探赤手空拳</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210152000 +0800" stop="20261210165000 +0800">
+		<title lang="zh">侠僧探案传奇洛阳花会</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210165000 +0800" stop="20261210184000 +0800">
+		<title lang="zh">血战湘江</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210184000 +0800" stop="20261210203000 +0800">
+		<title lang="zh">英伦对决</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210203000 +0800" stop="20261210220000 +0800">
+		<title lang="zh">密林追击</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210220000 +0800" stop="20261210233500 +0800">
+		<title lang="zh">刘老庄八十二壮士</title>
+	</programme>
+	<programme channel="CHC动作电影" start="20261210233500 +0800" stop="20261210235900 +0800">
+		<title lang="zh">军事禁区</title>
+	</programme>
 	<channel id="CHC家庭影院">
 		<display-name lang="zh">CHC家庭影院</display-name>
 	</channel>
-	<programme channel="CHC家庭影院" start="20261202000000 +0800" stop="20261202012000 +0800">
-		<title lang="zh">精彩呈现</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261202012000 +0800" stop="20261202024500 +0800">
-		<title lang="zh">黄河守墓人</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261202024500 +0800" stop="20261202044000 +0800">
-		<title lang="zh">天下无贼</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261202044000 +0800" stop="20261202061000 +0800">
-		<title lang="zh">我的喀喇昆仑</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261202061000 +0800" stop="20261202080500 +0800">
-		<title lang="zh">狼图腾</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261202080500 +0800" stop="20261202093500 +0800">
-		<title lang="zh">火线干探罪不可恕</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261202093500 +0800" stop="20261202113000 +0800">
-		<title lang="zh">我不是药神</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261202113000 +0800" stop="20261202133000 +0800">
-		<title lang="zh">蜘蛛侠英雄远征</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261202133000 +0800" stop="20261202150500 +0800">
-		<title lang="zh">谁是大英雄</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261202150500 +0800" stop="20261202170000 +0800">
-		<title lang="zh">勇敢者游戏决战丛林</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261202170000 +0800" stop="20261202184000 +0800">
-		<title lang="zh">惊蛰无声</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261202184000 +0800" stop="20261202203000 +0800">
-		<title lang="zh">春娇与志明</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261202203000 +0800" stop="20261202220000 +0800">
-		<title lang="zh">毛泽东在上海1924</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261202220000 +0800" stop="20261202235900 +0800">
-		<title lang="zh">匹诺曹</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261203000000 +0800" stop="20261203013000 +0800">
-		<title lang="zh">逐梦弯道</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261203013000 +0800" stop="20261203031500 +0800">
-		<title lang="zh">我爸没说的那件事</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261203031500 +0800" stop="20261203051000 +0800">
-		<title lang="zh">超能一家人</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261203051000 +0800" stop="20261203070000 +0800">
-		<title lang="zh">八月</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261203070000 +0800" stop="20261203090000 +0800">
-		<title lang="zh">独行月球</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261203090000 +0800" stop="20261203110000 +0800">
-		<title lang="zh">王牌特工特工学院</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261203110000 +0800" stop="20261203131000 +0800">
-		<title lang="zh">王牌特工2黄金圈</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261203131000 +0800" stop="20261203144000 +0800">
-		<title lang="zh">家乡有个辣妹子</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261203144000 +0800" stop="20261203165500 +0800">
-		<title lang="zh">超人</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261203165500 +0800" stop="20261203185500 +0800">
-		<title lang="zh">消失的她</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261203185500 +0800" stop="20261203203000 +0800">
-		<title lang="zh">恋爱通告</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261203203000 +0800" stop="20261203220000 +0800">
-		<title lang="zh">绝命孤城</title>
-	</programme>
-	<programme channel="CHC家庭影院" start="20261203220000 +0800" stop="20261203235900 +0800">
-		<title lang="zh">巴霍巴利王开端</title>
-	</programme>
 	<programme channel="CHC家庭影院" start="20261204000000 +0800" stop="20261204000500 +0800">
 		<title lang="zh">精彩呈现</title>
 	</programme>
@@ -528,306 +495,141 @@
 	<programme channel="CHC家庭影院" start="20261207233500 +0800" stop="20261207235900 +0800">
 		<title lang="zh">比悲伤更悲伤的故事</title>
 	</programme>
+	<programme channel="CHC家庭影院" start="20261208000000 +0800" stop="20261208012000 +0800">
+		<title lang="zh">精彩呈现</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261208012000 +0800" stop="20261208030000 +0800">
+		<title lang="zh">玩具总动员(3)</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261208030000 +0800" stop="20261208045000 +0800">
+		<title lang="zh">铁旗门</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261208045000 +0800" stop="20261208062500 +0800">
+		<title lang="zh">功夫</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261208062500 +0800" stop="20261208080000 +0800">
+		<title lang="zh">我要你好好的</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261208080000 +0800" stop="20261208094000 +0800">
+		<title lang="zh">鹦鹉杀</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261208094000 +0800" stop="20261208113500 +0800">
+		<title lang="zh">苏捷斯卡战役</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261208113500 +0800" stop="20261208132000 +0800">
+		<title lang="zh">军情五处利益之争</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261208132000 +0800" stop="20261208151500 +0800">
+		<title lang="zh">巨额来电</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261208151500 +0800" stop="20261208165500 +0800">
+		<title lang="zh">赛马女孩</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261208165500 +0800" stop="20261208182500 +0800">
+		<title lang="zh">生死狙杀</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261208182500 +0800" stop="20261208195500 +0800">
+		<title lang="zh">邻里邻医</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261208195500 +0800" stop="20261208220000 +0800">
+		<title lang="zh">扫毒3人在天涯</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261208220000 +0800" stop="20261208234500 +0800">
+		<title lang="zh">变种异煞</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261208234500 +0800" stop="20261208235900 +0800">
+		<title lang="zh">我爸没说的那件事</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261209000000 +0800" stop="20261209013000 +0800">
+		<title lang="zh">精彩呈现</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261209013000 +0800" stop="20261209031000 +0800">
+		<title lang="zh">陌路狂刀</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261209031000 +0800" stop="20261209050500 +0800">
+		<title lang="zh">血战湘江</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261209050500 +0800" stop="20261209072000 +0800">
+		<title lang="zh">中国乒乓之绝地反击</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261209072000 +0800" stop="20261209084500 +0800">
+		<title lang="zh">金臂童</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261209084500 +0800" stop="20261209105000 +0800">
+		<title lang="zh">没有一顿火锅解决不了的事</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261209105000 +0800" stop="20261209122500 +0800">
+		<title lang="zh">火线干探网络缉凶</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261209122500 +0800" stop="20261209135500 +0800">
+		<title lang="zh">跑起来</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261209135500 +0800" stop="20261209162000 +0800">
+		<title lang="zh">射雕英雄传侠之大者</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261209162000 +0800" stop="20261209180000 +0800">
+		<title lang="zh">秋之白华</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261209180000 +0800" stop="20261209200000 +0800">
+		<title lang="zh">春娇救志明</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261209200000 +0800" stop="20261209220000 +0800">
+		<title lang="zh">大约在冬季</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261209220000 +0800" stop="20261209233500 +0800">
+		<title lang="zh">企鹅布鲁姆</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261209233500 +0800" stop="20261209235900 +0800">
+		<title lang="zh">碧海情深</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261210000000 +0800" stop="20261210014500 +0800">
+		<title lang="zh">精彩呈现</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261210014500 +0800" stop="20261210031000 +0800">
+		<title lang="zh">获奖</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261210031000 +0800" stop="20261210045500 +0800">
+		<title lang="zh">大突围</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261210045500 +0800" stop="20261210064000 +0800">
+		<title lang="zh">钢的琴</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261210064000 +0800" stop="20261210081000 +0800">
+		<title lang="zh">萧十一郎</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261210081000 +0800" stop="20261210101000 +0800">
+		<title lang="zh">变形金刚超能勇士崛起</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261210101000 +0800" stop="20261210122000 +0800">
+		<title lang="zh">王牌特工2黄金圈</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261210122000 +0800" stop="20261210135000 +0800">
+		<title lang="zh">失而复得</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261210135000 +0800" stop="20261210152500 +0800">
+		<title lang="zh">冬天的骨头</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261210152500 +0800" stop="20261210170000 +0800">
+		<title lang="zh">谁是大英雄</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261210170000 +0800" stop="20261210183000 +0800">
+		<title lang="zh">魔殿屠龙</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261210183000 +0800" stop="20261210200000 +0800">
+		<title lang="zh">女汉子真爱公式</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261210200000 +0800" stop="20261210220000 +0800">
+		<title lang="zh">逆行人生</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261210220000 +0800" stop="20261210235500 +0800">
+		<title lang="zh">致莱斯利</title>
+	</programme>
+	<programme channel="CHC家庭影院" start="20261210235500 +0800" stop="20261210235900 +0800">
+		<title lang="zh">恋爱通告</title>
+	</programme>
 	<channel id="凤凰中文">
 		<display-name lang="zh">凤凰中文</display-name>
 	</channel>
-	<programme channel="凤凰中文" start="20261202000000 +0800" stop="20261202005700 +0800">
-		<title lang="zh">凤凰洲际快车</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202005700 +0800" stop="20261202010000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202010000 +0800" stop="20261202013000 +0800">
-		<title lang="zh">有报天天读</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202013000 +0800" stop="20261202020000 +0800">
-		<title lang="zh">潍柴动力凤凰大视野</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202020000 +0800" stop="20261202023000 +0800">
-		<title lang="zh">纪录大时代</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202023000 +0800" stop="20261202030000 +0800">
-		<title lang="zh">中国银行亚洲财经透视</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202030000 +0800" stop="20261202033000 +0800">
-		<title lang="zh">以岭药业新闻今日谈</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202033000 +0800" stop="20261202040000 +0800">
-		<title lang="zh">华润凤凰聚焦</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202040000 +0800" stop="20261202043000 +0800">
-		<title lang="zh">我们和牠们</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202043000 +0800" stop="20261202050000 +0800">
-		<title lang="zh">中国太平凤凰全球连线</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202050000 +0800" stop="20261202053000 +0800">
-		<title lang="zh">有报天天读</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202053000 +0800" stop="20261202060000 +0800">
-		<title lang="zh">凤凰冲击播时事亮亮点</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202060000 +0800" stop="20261202063000 +0800">
-		<title lang="zh">纪录大时代</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202063000 +0800" stop="20261202070000 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202070000 +0800" stop="20261202075700 +0800">
-		<title lang="zh">长隆凤凰早班车</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202075700 +0800" stop="20261202080000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202080000 +0800" stop="20261202085700 +0800">
-		<title lang="zh">长隆凤凰早班车</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202085700 +0800" stop="20261202090000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202090000 +0800" stop="20261202093000 +0800">
-		<title lang="zh">中国太平凤凰全球连线</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202093000 +0800" stop="20261202100000 +0800">
-		<title lang="zh">潍柴动力凤凰大视野</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202100000 +0800" stop="20261202105700 +0800">
-		<title lang="zh">凤凰正点播报1000</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202105700 +0800" stop="20261202110000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202110000 +0800" stop="20261202113000 +0800">
-		<title lang="zh">华润凤凰聚焦</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202113000 +0800" stop="20261202120000 +0800">
-		<title lang="zh">有报天天读</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202120000 +0800" stop="20261202125500 +0800">
-		<title lang="zh">中国旅游集团中旅发展启航1331凤凰午间专列</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202125500 +0800" stop="20261202130000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202130000 +0800" stop="20261202133000 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202133000 +0800" stop="20261202140000 +0800">
-		<title lang="zh">中国茅台近观中国</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202140000 +0800" stop="20261202143000 +0800">
-		<title lang="zh">玉柴机器石评天下</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202143000 +0800" stop="20261202150000 +0800">
-		<title lang="zh">潍柴动力凤凰大视野</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202150000 +0800" stop="20261202155700 +0800">
-		<title lang="zh">凤凰正点播报1500</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202155700 +0800" stop="20261202160000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202160000 +0800" stop="20261202163000 +0800">
-		<title lang="zh">凤凰冲击播时事亮亮点</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202163000 +0800" stop="20261202170000 +0800">
-		<title lang="zh">纪录大时代</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202170000 +0800" stop="20261202173000 +0800">
-		<title lang="zh">我们和牠们</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202173000 +0800" stop="20261202180000 +0800">
-		<title lang="zh">有报天天读</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202180000 +0800" stop="20261202182700 +0800">
-		<title lang="zh">凤凰焦点新闻1800</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202182700 +0800" stop="20261202183000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202183000 +0800" stop="20261202190000 +0800">
-		<title lang="zh">以岭药业新闻今日谈</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202190000 +0800" stop="20261202193000 +0800">
-		<title lang="zh">中国银行亚洲财经透视</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202193000 +0800" stop="20261202200000 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202200000 +0800" stop="20261202203000 +0800">
-		<title lang="zh">潍柴动力凤凰大视野</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202203000 +0800" stop="20261202210000 +0800">
-		<title lang="zh">凤凰冲击播军情观察室</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202210000 +0800" stop="20261202215500 +0800">
-		<title lang="zh">时事直通车</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202215500 +0800" stop="20261202220000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202220000 +0800" stop="20261202223000 +0800">
-		<title lang="zh">华润凤凰聚焦</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202223000 +0800" stop="20261202230000 +0800">
-		<title lang="zh">中国太平凤凰全球连线</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202230000 +0800" stop="20261202233000 +0800">
-		<title lang="zh">中国银行亚洲财经透视</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261202233000 +0800" stop="20261202235900 +0800">
-		<title lang="zh">以岭药业新闻今日谈</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203000000 +0800" stop="20261203005700 +0800">
-		<title lang="zh">凤凰洲际快车</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203005700 +0800" stop="20261203010000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203010000 +0800" stop="20261203013000 +0800">
-		<title lang="zh">有报天天读</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203013000 +0800" stop="20261203020000 +0800">
-		<title lang="zh">潍柴动力凤凰大视野</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203020000 +0800" stop="20261203023000 +0800">
-		<title lang="zh">纪录大时代</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203023000 +0800" stop="20261203030000 +0800">
-		<title lang="zh">中国银行亚洲财经透视</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203030000 +0800" stop="20261203033000 +0800">
-		<title lang="zh">以岭药业新闻今日谈</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203033000 +0800" stop="20261203040000 +0800">
-		<title lang="zh">华润凤凰聚焦</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203040000 +0800" stop="20261203043000 +0800">
-		<title lang="zh">玉柴机器石评天下</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203043000 +0800" stop="20261203050000 +0800">
-		<title lang="zh">中国太平凤凰全球连线</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203050000 +0800" stop="20261203053000 +0800">
-		<title lang="zh">有报天天读</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203053000 +0800" stop="20261203060000 +0800">
-		<title lang="zh">凤凰冲击播军情观察室</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203060000 +0800" stop="20261203063000 +0800">
-		<title lang="zh">纪录大时代</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203063000 +0800" stop="20261203070000 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203070000 +0800" stop="20261203075700 +0800">
-		<title lang="zh">长隆凤凰早班车</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203075700 +0800" stop="20261203080000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203080000 +0800" stop="20261203085700 +0800">
-		<title lang="zh">长隆凤凰早班车</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203085700 +0800" stop="20261203090000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203090000 +0800" stop="20261203093000 +0800">
-		<title lang="zh">中国太平凤凰全球连线</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203093000 +0800" stop="20261203100000 +0800">
-		<title lang="zh">潍柴动力凤凰大视野</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203100000 +0800" stop="20261203105700 +0800">
-		<title lang="zh">凤凰正点播报1000</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203105700 +0800" stop="20261203110000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203110000 +0800" stop="20261203113000 +0800">
-		<title lang="zh">华润凤凰聚焦</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203113000 +0800" stop="20261203120000 +0800">
-		<title lang="zh">有报天天读</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203120000 +0800" stop="20261203125500 +0800">
-		<title lang="zh">中国旅游集团中旅发展启航1331凤凰午间专列</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203125500 +0800" stop="20261203130000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203130000 +0800" stop="20261203133000 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203133000 +0800" stop="20261203140000 +0800">
-		<title lang="zh">中国一汽发现大湾区</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203140000 +0800" stop="20261203143000 +0800">
-		<title lang="zh">冷暖人生</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203143000 +0800" stop="20261203150000 +0800">
-		<title lang="zh">潍柴动力凤凰大视野</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203150000 +0800" stop="20261203155700 +0800">
-		<title lang="zh">凤凰正点播报1500</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203155700 +0800" stop="20261203160000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203160000 +0800" stop="20261203163000 +0800">
-		<title lang="zh">凤凰冲击播军情观察室</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203163000 +0800" stop="20261203170000 +0800">
-		<title lang="zh">纪录大时代</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203170000 +0800" stop="20261203171500 +0800">
-		<title lang="zh">我的香港故事</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203171500 +0800" stop="20261203173000 +0800">
-		<title lang="zh">我的香港故事</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203173000 +0800" stop="20261203180000 +0800">
-		<title lang="zh">有报天天读</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203180000 +0800" stop="20261203182700 +0800">
-		<title lang="zh">凤凰焦点新闻1800</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203182700 +0800" stop="20261203183000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203183000 +0800" stop="20261203190000 +0800">
-		<title lang="zh">以岭药业新闻今日谈</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203190000 +0800" stop="20261203193000 +0800">
-		<title lang="zh">中国银行亚洲财经透视</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203193000 +0800" stop="20261203200000 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203200000 +0800" stop="20261203203000 +0800">
-		<title lang="zh">潍柴动力凤凰大视野</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203203000 +0800" stop="20261203210000 +0800">
-		<title lang="zh">凤凰冲击播中远海运风云对话</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203210000 +0800" stop="20261203215500 +0800">
-		<title lang="zh">时事直通车</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203215500 +0800" stop="20261203220000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203220000 +0800" stop="20261203223000 +0800">
-		<title lang="zh">华润凤凰聚焦</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203223000 +0800" stop="20261203230000 +0800">
-		<title lang="zh">中国太平凤凰全球连线</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203230000 +0800" stop="20261203233000 +0800">
-		<title lang="zh">中国银行亚洲财经透视</title>
-	</programme>
-	<programme channel="凤凰中文" start="20261203233000 +0800" stop="20261203235900 +0800">
-		<title lang="zh">以岭药业新闻今日谈</title>
-	</programme>
 	<programme channel="凤凰中文" start="20261204000000 +0800" stop="20261204005700 +0800">
 		<title lang="zh">凤凰洲际快车</title>
 	</programme>
@@ -1401,387 +1203,453 @@
 	<programme channel="凤凰中文" start="20261207233000 +0800" stop="20261207235900 +0800">
 		<title lang="zh">以岭药业新闻今日谈</title>
 	</programme>
+	<programme channel="凤凰中文" start="20261208000000 +0800" stop="20261208005700 +0800">
+		<title lang="zh">凤凰洲际快车</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208005700 +0800" stop="20261208010000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208010000 +0800" stop="20261208013000 +0800">
+		<title lang="zh">有报天天读</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208013000 +0800" stop="20261208020000 +0800">
+		<title lang="zh">潍柴动力凤凰大视野</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208020000 +0800" stop="20261208023000 +0800">
+		<title lang="zh">纪录大时代</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208023000 +0800" stop="20261208030000 +0800">
+		<title lang="zh">中国银行亚洲财经透视</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208030000 +0800" stop="20261208033000 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208033000 +0800" stop="20261208040000 +0800">
+		<title lang="zh">华润凤凰聚焦</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208040000 +0800" stop="20261208043000 +0800">
+		<title lang="zh">空间观策</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208043000 +0800" stop="20261208050000 +0800">
+		<title lang="zh">中国太平凤凰全球连线</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208050000 +0800" stop="20261208053000 +0800">
+		<title lang="zh">有报天天读</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208053000 +0800" stop="20261208060000 +0800">
+		<title lang="zh">凤凰冲击播口子窖问答神州</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208060000 +0800" stop="20261208063000 +0800">
+		<title lang="zh">纪录大时代</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208063000 +0800" stop="20261208070000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208070000 +0800" stop="20261208075700 +0800">
+		<title lang="zh">长隆凤凰早班车</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208075700 +0800" stop="20261208080000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208080000 +0800" stop="20261208085700 +0800">
+		<title lang="zh">长隆凤凰早班车</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208085700 +0800" stop="20261208090000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208090000 +0800" stop="20261208093000 +0800">
+		<title lang="zh">中国太平凤凰全球连线</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208093000 +0800" stop="20261208100000 +0800">
+		<title lang="zh">潍柴动力凤凰大视野</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208100000 +0800" stop="20261208105700 +0800">
+		<title lang="zh">凤凰正点播报1000</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208105700 +0800" stop="20261208110000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208110000 +0800" stop="20261208113000 +0800">
+		<title lang="zh">华润凤凰聚焦</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208113000 +0800" stop="20261208120000 +0800">
+		<title lang="zh">有报天天读</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208120000 +0800" stop="20261208125500 +0800">
+		<title lang="zh">中国旅游集团中旅发展启航1331凤凰午间专列</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208125500 +0800" stop="20261208130000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208130000 +0800" stop="20261208133000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208133000 +0800" stop="20261208134500 +0800">
+		<title lang="zh">我的香港故事</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208134500 +0800" stop="20261208143000 +0800">
+		<title lang="zh">古井贡酒年份原浆古20笑逐言开</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208143000 +0800" stop="20261208150000 +0800">
+		<title lang="zh">潍柴动力凤凰大视野</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208150000 +0800" stop="20261208155700 +0800">
+		<title lang="zh">凤凰正点播报1500</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208155700 +0800" stop="20261208160000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208160000 +0800" stop="20261208163000 +0800">
+		<title lang="zh">凤凰冲击播口子窖问答神州</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208163000 +0800" stop="20261208170000 +0800">
+		<title lang="zh">纪录大时代</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208170000 +0800" stop="20261208173000 +0800">
+		<title lang="zh">中国一汽发现大湾区</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208173000 +0800" stop="20261208180000 +0800">
+		<title lang="zh">有报天天读</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208180000 +0800" stop="20261208182700 +0800">
+		<title lang="zh">凤凰焦点新闻1800</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208182700 +0800" stop="20261208183000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208183000 +0800" stop="20261208190000 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208190000 +0800" stop="20261208193000 +0800">
+		<title lang="zh">中国银行亚洲财经透视</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208193000 +0800" stop="20261208200000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208200000 +0800" stop="20261208203000 +0800">
+		<title lang="zh">潍柴动力凤凰大视野</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208203000 +0800" stop="20261208210000 +0800">
+		<title lang="zh">凤凰冲击播时事亮亮点</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208210000 +0800" stop="20261208215500 +0800">
+		<title lang="zh">时事直通车</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208215500 +0800" stop="20261208220000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208220000 +0800" stop="20261208223000 +0800">
+		<title lang="zh">华润凤凰聚焦</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208223000 +0800" stop="20261208230000 +0800">
+		<title lang="zh">中国太平凤凰全球连线</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208230000 +0800" stop="20261208233000 +0800">
+		<title lang="zh">中国银行亚洲财经透视</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261208233000 +0800" stop="20261208235900 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209000000 +0800" stop="20261209005700 +0800">
+		<title lang="zh">凤凰洲际快车</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209005700 +0800" stop="20261209010000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209010000 +0800" stop="20261209013000 +0800">
+		<title lang="zh">有报天天读</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209013000 +0800" stop="20261209020000 +0800">
+		<title lang="zh">潍柴动力凤凰大视野</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209020000 +0800" stop="20261209023000 +0800">
+		<title lang="zh">纪录大时代</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209023000 +0800" stop="20261209030000 +0800">
+		<title lang="zh">中国银行亚洲财经透视</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209030000 +0800" stop="20261209033000 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209033000 +0800" stop="20261209040000 +0800">
+		<title lang="zh">华润凤凰聚焦</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209040000 +0800" stop="20261209043000 +0800">
+		<title lang="zh">我们和牠们</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209043000 +0800" stop="20261209050000 +0800">
+		<title lang="zh">中国太平凤凰全球连线</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209050000 +0800" stop="20261209053000 +0800">
+		<title lang="zh">有报天天读</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209053000 +0800" stop="20261209060000 +0800">
+		<title lang="zh">凤凰冲击播时事亮亮点</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209060000 +0800" stop="20261209063000 +0800">
+		<title lang="zh">纪录大时代</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209063000 +0800" stop="20261209070000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209070000 +0800" stop="20261209075700 +0800">
+		<title lang="zh">长隆凤凰早班车</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209075700 +0800" stop="20261209080000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209080000 +0800" stop="20261209085700 +0800">
+		<title lang="zh">长隆凤凰早班车</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209085700 +0800" stop="20261209090000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209090000 +0800" stop="20261209093000 +0800">
+		<title lang="zh">中国太平凤凰全球连线</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209093000 +0800" stop="20261209100000 +0800">
+		<title lang="zh">潍柴动力凤凰大视野</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209100000 +0800" stop="20261209105700 +0800">
+		<title lang="zh">凤凰正点播报1000</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209105700 +0800" stop="20261209110000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209110000 +0800" stop="20261209113000 +0800">
+		<title lang="zh">华润凤凰聚焦</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209113000 +0800" stop="20261209120000 +0800">
+		<title lang="zh">有报天天读</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209120000 +0800" stop="20261209125500 +0800">
+		<title lang="zh">中国旅游集团中旅发展启航1331凤凰午间专列</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209125500 +0800" stop="20261209130000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209130000 +0800" stop="20261209133000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209133000 +0800" stop="20261209140000 +0800">
+		<title lang="zh">中国茅台近观中国</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209140000 +0800" stop="20261209143000 +0800">
+		<title lang="zh">玉柴机器石评天下</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209143000 +0800" stop="20261209150000 +0800">
+		<title lang="zh">潍柴动力凤凰大视野</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209150000 +0800" stop="20261209155700 +0800">
+		<title lang="zh">凤凰正点播报1500</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209155700 +0800" stop="20261209160000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209160000 +0800" stop="20261209163000 +0800">
+		<title lang="zh">凤凰冲击播时事亮亮点</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209163000 +0800" stop="20261209170000 +0800">
+		<title lang="zh">纪录大时代</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209170000 +0800" stop="20261209173000 +0800">
+		<title lang="zh">我们和牠们</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209173000 +0800" stop="20261209180000 +0800">
+		<title lang="zh">有报天天读</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209180000 +0800" stop="20261209182700 +0800">
+		<title lang="zh">凤凰焦点新闻1800</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209182700 +0800" stop="20261209183000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209183000 +0800" stop="20261209190000 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209190000 +0800" stop="20261209193000 +0800">
+		<title lang="zh">中国银行亚洲财经透视</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209193000 +0800" stop="20261209200000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209200000 +0800" stop="20261209203000 +0800">
+		<title lang="zh">潍柴动力凤凰大视野</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209203000 +0800" stop="20261209210000 +0800">
+		<title lang="zh">凤凰冲击播军情观察室</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209210000 +0800" stop="20261209215500 +0800">
+		<title lang="zh">时事直通车</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209215500 +0800" stop="20261209220000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209220000 +0800" stop="20261209223000 +0800">
+		<title lang="zh">华润凤凰聚焦</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209223000 +0800" stop="20261209230000 +0800">
+		<title lang="zh">中国太平凤凰全球连线</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209230000 +0800" stop="20261209233000 +0800">
+		<title lang="zh">中国银行亚洲财经透视</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261209233000 +0800" stop="20261209235900 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210000000 +0800" stop="20261210005700 +0800">
+		<title lang="zh">凤凰洲际快车</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210005700 +0800" stop="20261210010000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210010000 +0800" stop="20261210013000 +0800">
+		<title lang="zh">有报天天读</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210013000 +0800" stop="20261210020000 +0800">
+		<title lang="zh">潍柴动力凤凰大视野</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210020000 +0800" stop="20261210023000 +0800">
+		<title lang="zh">纪录大时代</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210023000 +0800" stop="20261210030000 +0800">
+		<title lang="zh">中国银行亚洲财经透视</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210030000 +0800" stop="20261210033000 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210033000 +0800" stop="20261210040000 +0800">
+		<title lang="zh">华润凤凰聚焦</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210040000 +0800" stop="20261210043000 +0800">
+		<title lang="zh">玉柴机器石评天下</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210043000 +0800" stop="20261210050000 +0800">
+		<title lang="zh">中国太平凤凰全球连线</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210050000 +0800" stop="20261210053000 +0800">
+		<title lang="zh">有报天天读</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210053000 +0800" stop="20261210060000 +0800">
+		<title lang="zh">凤凰冲击播军情观察室</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210060000 +0800" stop="20261210063000 +0800">
+		<title lang="zh">纪录大时代</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210063000 +0800" stop="20261210070000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210070000 +0800" stop="20261210075700 +0800">
+		<title lang="zh">长隆凤凰早班车</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210075700 +0800" stop="20261210080000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210080000 +0800" stop="20261210085700 +0800">
+		<title lang="zh">长隆凤凰早班车</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210085700 +0800" stop="20261210090000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210090000 +0800" stop="20261210093000 +0800">
+		<title lang="zh">中国太平凤凰全球连线</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210093000 +0800" stop="20261210100000 +0800">
+		<title lang="zh">潍柴动力凤凰大视野</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210100000 +0800" stop="20261210105700 +0800">
+		<title lang="zh">凤凰正点播报1000</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210105700 +0800" stop="20261210110000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210110000 +0800" stop="20261210113000 +0800">
+		<title lang="zh">华润凤凰聚焦</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210113000 +0800" stop="20261210120000 +0800">
+		<title lang="zh">有报天天读</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210120000 +0800" stop="20261210125500 +0800">
+		<title lang="zh">中国旅游集团中旅发展启航1331凤凰午间专列</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210125500 +0800" stop="20261210130000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210130000 +0800" stop="20261210133000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210133000 +0800" stop="20261210140000 +0800">
+		<title lang="zh">中国一汽发现大湾区</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210140000 +0800" stop="20261210143000 +0800">
+		<title lang="zh">冷暖人生</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210143000 +0800" stop="20261210150000 +0800">
+		<title lang="zh">潍柴动力凤凰大视野</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210150000 +0800" stop="20261210155700 +0800">
+		<title lang="zh">凤凰正点播报1500</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210155700 +0800" stop="20261210160000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210160000 +0800" stop="20261210163000 +0800">
+		<title lang="zh">凤凰冲击播军情观察室</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210163000 +0800" stop="20261210170000 +0800">
+		<title lang="zh">纪录大时代</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210170000 +0800" stop="20261210171500 +0800">
+		<title lang="zh">我的香港故事</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210171500 +0800" stop="20261210173000 +0800">
+		<title lang="zh">我的香港故事</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210173000 +0800" stop="20261210180000 +0800">
+		<title lang="zh">有报天天读</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210180000 +0800" stop="20261210182700 +0800">
+		<title lang="zh">凤凰焦点新闻1800</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210182700 +0800" stop="20261210183000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210183000 +0800" stop="20261210190000 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210190000 +0800" stop="20261210193000 +0800">
+		<title lang="zh">中国银行亚洲财经透视</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210193000 +0800" stop="20261210200000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210200000 +0800" stop="20261210203000 +0800">
+		<title lang="zh">潍柴动力凤凰大视野</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210203000 +0800" stop="20261210210000 +0800">
+		<title lang="zh">凤凰冲击播中远海运风云对话</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210210000 +0800" stop="20261210215500 +0800">
+		<title lang="zh">时事直通车</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210215500 +0800" stop="20261210220000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210220000 +0800" stop="20261210223000 +0800">
+		<title lang="zh">华润凤凰聚焦</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210223000 +0800" stop="20261210230000 +0800">
+		<title lang="zh">中国太平凤凰全球连线</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210230000 +0800" stop="20261210233000 +0800">
+		<title lang="zh">中国银行亚洲财经透视</title>
+	</programme>
+	<programme channel="凤凰中文" start="20261210233000 +0800" stop="20261210235900 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
 	<channel id="凤凰资讯">
 		<display-name lang="zh">凤凰资讯</display-name>
 	</channel>
-	<programme channel="凤凰资讯" start="20261202000000 +0800" stop="20261202005700 +0800">
-		<title lang="zh">凤凰洲际快车</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202005700 +0800" stop="20261202010000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202010000 +0800" stop="20261202012700 +0800">
-		<title lang="zh">凤凰正点播报0100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202012700 +0800" stop="20261202013000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202013000 +0800" stop="20261202020000 +0800">
-		<title lang="zh">金石财经</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202020000 +0800" stop="20261202022700 +0800">
-		<title lang="zh">凤凰正点播报0100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202022700 +0800" stop="20261202023000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202023000 +0800" stop="20261202030000 +0800">
-		<title lang="zh">临工集团凤凰财经日报</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202030000 +0800" stop="20261202032700 +0800">
-		<title lang="zh">凤凰正点播报0100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202032700 +0800" stop="20261202033000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202033000 +0800" stop="20261202040000 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202040000 +0800" stop="20261202042700 +0800">
-		<title lang="zh">凤凰正点播报0100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202042700 +0800" stop="20261202043000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202043000 +0800" stop="20261202045700 +0800">
-		<title lang="zh">凤凰正点播报0100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202045700 +0800" stop="20261202050000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202050000 +0800" stop="20261202052700 +0800">
-		<title lang="zh">凤凰正点播报0100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202052700 +0800" stop="20261202053000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202053000 +0800" stop="20261202060000 +0800">
-		<title lang="zh">以岭药业新闻今日谈</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202060000 +0800" stop="20261202062700 +0800">
-		<title lang="zh">凤凰正点播报0100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202062700 +0800" stop="20261202063000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202063000 +0800" stop="20261202070000 +0800">
-		<title lang="zh">凤凰聚焦</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202070000 +0800" stop="20261202075700 +0800">
-		<title lang="zh">长隆凤凰早班车</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202075700 +0800" stop="20261202080000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202080000 +0800" stop="20261202085700 +0800">
-		<title lang="zh">长隆凤凰早班车</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202085700 +0800" stop="20261202090000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202090000 +0800" stop="20261202092700 +0800">
-		<title lang="zh">凤凰正点播报0900</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202092700 +0800" stop="20261202093000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202093000 +0800" stop="20261202100000 +0800">
-		<title lang="zh">金石财经</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202100000 +0800" stop="20261202105700 +0800">
-		<title lang="zh">凤凰正点播报1000</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202105700 +0800" stop="20261202110000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202110000 +0800" stop="20261202112700 +0800">
-		<title lang="zh">凤凰正点播报1100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202112700 +0800" stop="20261202113000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202113000 +0800" stop="20261202120000 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202120000 +0800" stop="20261202125500 +0800">
-		<title lang="zh">中国旅游集团中旅发展启航1331凤凰午间专列</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202125500 +0800" stop="20261202130000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202130000 +0800" stop="20261202132700 +0800">
-		<title lang="zh">凤凰正点播报1300</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202132700 +0800" stop="20261202133000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202133000 +0800" stop="20261202140000 +0800">
-		<title lang="zh">金石财经</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202140000 +0800" stop="20261202142700 +0800">
-		<title lang="zh">凤凰正点播报1400</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202142700 +0800" stop="20261202143000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202143000 +0800" stop="20261202150000 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202150000 +0800" stop="20261202155700 +0800">
-		<title lang="zh">凤凰正点播报1500</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202155700 +0800" stop="20261202160000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202160000 +0800" stop="20261202165700 +0800">
-		<title lang="zh">凤凰正点播报1600</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202165700 +0800" stop="20261202170000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202170000 +0800" stop="20261202172700 +0800">
-		<title lang="zh">凤凰正点播报1700</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202172700 +0800" stop="20261202173000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202173000 +0800" stop="20261202180000 +0800">
-		<title lang="zh">金石财经</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202180000 +0800" stop="20261202182700 +0800">
-		<title lang="zh">阳光保险凤凰焦点新闻1800</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202182700 +0800" stop="20261202183000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202183000 +0800" stop="20261202190000 +0800">
-		<title lang="zh">以岭药业新闻今日谈</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202190000 +0800" stop="20261202195700 +0800">
-		<title lang="zh">赛轮轮胎华闻大直播</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202195700 +0800" stop="20261202200000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202200000 +0800" stop="20261202202700 +0800">
-		<title lang="zh">阳光保险凤凰焦点新闻2000</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202202700 +0800" stop="20261202203000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202203000 +0800" stop="20261202210000 +0800">
-		<title lang="zh">临工集团凤凰财经日报</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202210000 +0800" stop="20261202215500 +0800">
-		<title lang="zh">时事直通车</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202215500 +0800" stop="20261202220000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202220000 +0800" stop="20261202223000 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202223000 +0800" stop="20261202230000 +0800">
-		<title lang="zh">以岭药业新闻今日谈</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202230000 +0800" stop="20261202232700 +0800">
-		<title lang="zh">阳光保险凤凰焦点新闻2300</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202232700 +0800" stop="20261202233000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261202233000 +0800" stop="20261202235900 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203000000 +0800" stop="20261203005700 +0800">
-		<title lang="zh">凤凰洲际快车</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203005700 +0800" stop="20261203010000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203010000 +0800" stop="20261203012700 +0800">
-		<title lang="zh">凤凰正点播报0100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203012700 +0800" stop="20261203013000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203013000 +0800" stop="20261203020000 +0800">
-		<title lang="zh">金石财经</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203020000 +0800" stop="20261203022700 +0800">
-		<title lang="zh">凤凰正点播报0100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203022700 +0800" stop="20261203023000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203023000 +0800" stop="20261203030000 +0800">
-		<title lang="zh">临工集团凤凰财经日报</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203030000 +0800" stop="20261203032700 +0800">
-		<title lang="zh">凤凰正点播报0100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203032700 +0800" stop="20261203033000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203033000 +0800" stop="20261203040000 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203040000 +0800" stop="20261203042700 +0800">
-		<title lang="zh">凤凰正点播报0100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203042700 +0800" stop="20261203043000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203043000 +0800" stop="20261203045700 +0800">
-		<title lang="zh">凤凰正点播报0100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203045700 +0800" stop="20261203050000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203050000 +0800" stop="20261203052700 +0800">
-		<title lang="zh">凤凰正点播报0100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203052700 +0800" stop="20261203053000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203053000 +0800" stop="20261203060000 +0800">
-		<title lang="zh">以岭药业新闻今日谈</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203060000 +0800" stop="20261203062700 +0800">
-		<title lang="zh">凤凰正点播报0100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203062700 +0800" stop="20261203063000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203063000 +0800" stop="20261203070000 +0800">
-		<title lang="zh">凤凰聚焦</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203070000 +0800" stop="20261203075700 +0800">
-		<title lang="zh">长隆凤凰早班车</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203075700 +0800" stop="20261203080000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203080000 +0800" stop="20261203085700 +0800">
-		<title lang="zh">长隆凤凰早班车</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203085700 +0800" stop="20261203090000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203090000 +0800" stop="20261203092700 +0800">
-		<title lang="zh">凤凰正点播报0900</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203092700 +0800" stop="20261203093000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203093000 +0800" stop="20261203100000 +0800">
-		<title lang="zh">金石财经</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203100000 +0800" stop="20261203105700 +0800">
-		<title lang="zh">凤凰正点播报1000</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203105700 +0800" stop="20261203110000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203110000 +0800" stop="20261203112700 +0800">
-		<title lang="zh">凤凰正点播报1100</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203112700 +0800" stop="20261203113000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203113000 +0800" stop="20261203120000 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203120000 +0800" stop="20261203125500 +0800">
-		<title lang="zh">中国旅游集团中旅发展启航1331凤凰午间专列</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203125500 +0800" stop="20261203130000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203130000 +0800" stop="20261203132700 +0800">
-		<title lang="zh">凤凰正点播报1300</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203132700 +0800" stop="20261203133000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203133000 +0800" stop="20261203140000 +0800">
-		<title lang="zh">金石财经</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203140000 +0800" stop="20261203142700 +0800">
-		<title lang="zh">凤凰正点播报1400</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203142700 +0800" stop="20261203143000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203143000 +0800" stop="20261203150000 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203150000 +0800" stop="20261203155700 +0800">
-		<title lang="zh">凤凰正点播报1500</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203155700 +0800" stop="20261203160000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203160000 +0800" stop="20261203165700 +0800">
-		<title lang="zh">凤凰正点播报1600</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203165700 +0800" stop="20261203170000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203170000 +0800" stop="20261203172700 +0800">
-		<title lang="zh">凤凰正点播报1700</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203172700 +0800" stop="20261203173000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203173000 +0800" stop="20261203180000 +0800">
-		<title lang="zh">金石财经</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203180000 +0800" stop="20261203182700 +0800">
-		<title lang="zh">阳光保险凤凰焦点新闻1800</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203182700 +0800" stop="20261203183000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203183000 +0800" stop="20261203190000 +0800">
-		<title lang="zh">以岭药业新闻今日谈</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203190000 +0800" stop="20261203195700 +0800">
-		<title lang="zh">赛轮轮胎华闻大直播</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203195700 +0800" stop="20261203200000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203200000 +0800" stop="20261203202700 +0800">
-		<title lang="zh">阳光保险凤凰焦点新闻2000</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203202700 +0800" stop="20261203203000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203203000 +0800" stop="20261203210000 +0800">
-		<title lang="zh">临工集团凤凰财经日报</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203210000 +0800" stop="20261203215500 +0800">
-		<title lang="zh">时事直通车</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203215500 +0800" stop="20261203220000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203220000 +0800" stop="20261203223000 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203223000 +0800" stop="20261203230000 +0800">
-		<title lang="zh">以岭药业新闻今日谈</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203230000 +0800" stop="20261203232700 +0800">
-		<title lang="zh">阳光保险凤凰焦点新闻2300</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203232700 +0800" stop="20261203233000 +0800">
-		<title lang="zh">凤凰气象站</title>
-	</programme>
-	<programme channel="凤凰资讯" start="20261203233000 +0800" stop="20261203235900 +0800">
-		<title lang="zh">总编辑时间</title>
-	</programme>
 	<programme channel="凤凰资讯" start="20261204000000 +0800" stop="20261204005700 +0800">
 		<title lang="zh">凤凰洲际快车</title>
 	</programme>
@@ -2547,103 +2415,658 @@
 	<programme channel="凤凰资讯" start="20261207233000 +0800" stop="20261207235900 +0800">
 		<title lang="zh">总编辑时间</title>
 	</programme>
+	<programme channel="凤凰资讯" start="20261208000000 +0800" stop="20261208005700 +0800">
+		<title lang="zh">凤凰洲际快车</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208005700 +0800" stop="20261208010000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208010000 +0800" stop="20261208012700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208012700 +0800" stop="20261208013000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208013000 +0800" stop="20261208020000 +0800">
+		<title lang="zh">金石财经</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208020000 +0800" stop="20261208022700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208022700 +0800" stop="20261208023000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208023000 +0800" stop="20261208030000 +0800">
+		<title lang="zh">临工集团凤凰财经日报</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208030000 +0800" stop="20261208032700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208032700 +0800" stop="20261208033000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208033000 +0800" stop="20261208040000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208040000 +0800" stop="20261208042700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208042700 +0800" stop="20261208043000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208043000 +0800" stop="20261208045700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208045700 +0800" stop="20261208050000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208050000 +0800" stop="20261208052700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208052700 +0800" stop="20261208053000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208053000 +0800" stop="20261208060000 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208060000 +0800" stop="20261208062700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208062700 +0800" stop="20261208063000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208063000 +0800" stop="20261208070000 +0800">
+		<title lang="zh">凤凰聚焦</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208070000 +0800" stop="20261208075700 +0800">
+		<title lang="zh">长隆凤凰早班车</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208075700 +0800" stop="20261208080000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208080000 +0800" stop="20261208085700 +0800">
+		<title lang="zh">长隆凤凰早班车</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208085700 +0800" stop="20261208090000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208090000 +0800" stop="20261208092700 +0800">
+		<title lang="zh">凤凰正点播报0900</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208092700 +0800" stop="20261208093000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208093000 +0800" stop="20261208100000 +0800">
+		<title lang="zh">金石财经</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208100000 +0800" stop="20261208105700 +0800">
+		<title lang="zh">凤凰正点播报1000</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208105700 +0800" stop="20261208110000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208110000 +0800" stop="20261208112700 +0800">
+		<title lang="zh">凤凰正点播报1100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208112700 +0800" stop="20261208113000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208113000 +0800" stop="20261208120000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208120000 +0800" stop="20261208125500 +0800">
+		<title lang="zh">中国旅游集团中旅发展启航1331凤凰午间专列</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208125500 +0800" stop="20261208130000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208130000 +0800" stop="20261208132700 +0800">
+		<title lang="zh">凤凰正点播报1300</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208132700 +0800" stop="20261208140000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208140000 +0800" stop="20261208142700 +0800">
+		<title lang="zh">凤凰正点播报1400</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208142700 +0800" stop="20261208143000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208143000 +0800" stop="20261208150000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208150000 +0800" stop="20261208155700 +0800">
+		<title lang="zh">凤凰正点播报1500</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208155700 +0800" stop="20261208160000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208160000 +0800" stop="20261208165700 +0800">
+		<title lang="zh">凤凰正点播报1600</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208165700 +0800" stop="20261208170000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208170000 +0800" stop="20261208172700 +0800">
+		<title lang="zh">凤凰正点播报1700</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208172700 +0800" stop="20261208173000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208173000 +0800" stop="20261208180000 +0800">
+		<title lang="zh">金石财经</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208180000 +0800" stop="20261208182700 +0800">
+		<title lang="zh">阳光保险凤凰焦点新闻1800</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208182700 +0800" stop="20261208183000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208183000 +0800" stop="20261208190000 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208190000 +0800" stop="20261208195700 +0800">
+		<title lang="zh">赛轮轮胎华闻大直播</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208195700 +0800" stop="20261208200000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208200000 +0800" stop="20261208202700 +0800">
+		<title lang="zh">阳光保险凤凰焦点新闻2000</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208202700 +0800" stop="20261208203000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208203000 +0800" stop="20261208210000 +0800">
+		<title lang="zh">临工集团凤凰财经日报</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208210000 +0800" stop="20261208215500 +0800">
+		<title lang="zh">时事直通车</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208215500 +0800" stop="20261208220000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208220000 +0800" stop="20261208223000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208223000 +0800" stop="20261208230000 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208230000 +0800" stop="20261208232700 +0800">
+		<title lang="zh">阳光保险凤凰焦点新闻2300</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208232700 +0800" stop="20261208233000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261208233000 +0800" stop="20261208235900 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209000000 +0800" stop="20261209005700 +0800">
+		<title lang="zh">凤凰洲际快车</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209005700 +0800" stop="20261209010000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209010000 +0800" stop="20261209012700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209012700 +0800" stop="20261209013000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209013000 +0800" stop="20261209020000 +0800">
+		<title lang="zh">金石财经</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209020000 +0800" stop="20261209022700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209022700 +0800" stop="20261209023000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209023000 +0800" stop="20261209030000 +0800">
+		<title lang="zh">临工集团凤凰财经日报</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209030000 +0800" stop="20261209032700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209032700 +0800" stop="20261209033000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209033000 +0800" stop="20261209040000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209040000 +0800" stop="20261209042700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209042700 +0800" stop="20261209043000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209043000 +0800" stop="20261209045700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209045700 +0800" stop="20261209050000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209050000 +0800" stop="20261209052700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209052700 +0800" stop="20261209053000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209053000 +0800" stop="20261209060000 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209060000 +0800" stop="20261209062700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209062700 +0800" stop="20261209063000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209063000 +0800" stop="20261209070000 +0800">
+		<title lang="zh">凤凰聚焦</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209070000 +0800" stop="20261209075700 +0800">
+		<title lang="zh">长隆凤凰早班车</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209075700 +0800" stop="20261209080000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209080000 +0800" stop="20261209085700 +0800">
+		<title lang="zh">长隆凤凰早班车</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209085700 +0800" stop="20261209090000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209090000 +0800" stop="20261209092700 +0800">
+		<title lang="zh">凤凰正点播报0900</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209092700 +0800" stop="20261209093000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209093000 +0800" stop="20261209100000 +0800">
+		<title lang="zh">金石财经</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209100000 +0800" stop="20261209105700 +0800">
+		<title lang="zh">凤凰正点播报1000</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209105700 +0800" stop="20261209110000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209110000 +0800" stop="20261209112700 +0800">
+		<title lang="zh">凤凰正点播报1100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209112700 +0800" stop="20261209113000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209113000 +0800" stop="20261209120000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209120000 +0800" stop="20261209125500 +0800">
+		<title lang="zh">中国旅游集团中旅发展启航1331凤凰午间专列</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209125500 +0800" stop="20261209130000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209130000 +0800" stop="20261209132700 +0800">
+		<title lang="zh">凤凰正点播报1300</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209132700 +0800" stop="20261209140000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209140000 +0800" stop="20261209142700 +0800">
+		<title lang="zh">凤凰正点播报1400</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209142700 +0800" stop="20261209143000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209143000 +0800" stop="20261209150000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209150000 +0800" stop="20261209155700 +0800">
+		<title lang="zh">凤凰正点播报1500</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209155700 +0800" stop="20261209160000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209160000 +0800" stop="20261209165700 +0800">
+		<title lang="zh">凤凰正点播报1600</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209165700 +0800" stop="20261209170000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209170000 +0800" stop="20261209172700 +0800">
+		<title lang="zh">凤凰正点播报1700</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209172700 +0800" stop="20261209173000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209173000 +0800" stop="20261209180000 +0800">
+		<title lang="zh">金石财经</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209180000 +0800" stop="20261209182700 +0800">
+		<title lang="zh">阳光保险凤凰焦点新闻1800</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209182700 +0800" stop="20261209183000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209183000 +0800" stop="20261209190000 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209190000 +0800" stop="20261209195700 +0800">
+		<title lang="zh">赛轮轮胎华闻大直播</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209195700 +0800" stop="20261209200000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209200000 +0800" stop="20261209202700 +0800">
+		<title lang="zh">阳光保险凤凰焦点新闻2000</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209202700 +0800" stop="20261209203000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209203000 +0800" stop="20261209210000 +0800">
+		<title lang="zh">临工集团凤凰财经日报</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209210000 +0800" stop="20261209215500 +0800">
+		<title lang="zh">时事直通车</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209215500 +0800" stop="20261209220000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209220000 +0800" stop="20261209223000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209223000 +0800" stop="20261209230000 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209230000 +0800" stop="20261209232700 +0800">
+		<title lang="zh">阳光保险凤凰焦点新闻2300</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209232700 +0800" stop="20261209233000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261209233000 +0800" stop="20261209235900 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210000000 +0800" stop="20261210005700 +0800">
+		<title lang="zh">凤凰洲际快车</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210005700 +0800" stop="20261210010000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210010000 +0800" stop="20261210012700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210012700 +0800" stop="20261210013000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210013000 +0800" stop="20261210020000 +0800">
+		<title lang="zh">金石财经</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210020000 +0800" stop="20261210022700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210022700 +0800" stop="20261210023000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210023000 +0800" stop="20261210030000 +0800">
+		<title lang="zh">临工集团凤凰财经日报</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210030000 +0800" stop="20261210032700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210032700 +0800" stop="20261210033000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210033000 +0800" stop="20261210040000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210040000 +0800" stop="20261210042700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210042700 +0800" stop="20261210043000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210043000 +0800" stop="20261210045700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210045700 +0800" stop="20261210050000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210050000 +0800" stop="20261210052700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210052700 +0800" stop="20261210053000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210053000 +0800" stop="20261210060000 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210060000 +0800" stop="20261210062700 +0800">
+		<title lang="zh">凤凰正点播报0100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210062700 +0800" stop="20261210063000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210063000 +0800" stop="20261210070000 +0800">
+		<title lang="zh">凤凰聚焦</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210070000 +0800" stop="20261210075700 +0800">
+		<title lang="zh">长隆凤凰早班车</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210075700 +0800" stop="20261210080000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210080000 +0800" stop="20261210085700 +0800">
+		<title lang="zh">长隆凤凰早班车</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210085700 +0800" stop="20261210090000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210090000 +0800" stop="20261210092700 +0800">
+		<title lang="zh">凤凰正点播报0900</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210092700 +0800" stop="20261210093000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210093000 +0800" stop="20261210100000 +0800">
+		<title lang="zh">金石财经</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210100000 +0800" stop="20261210105700 +0800">
+		<title lang="zh">凤凰正点播报1000</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210105700 +0800" stop="20261210110000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210110000 +0800" stop="20261210112700 +0800">
+		<title lang="zh">凤凰正点播报1100</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210112700 +0800" stop="20261210113000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210113000 +0800" stop="20261210120000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210120000 +0800" stop="20261210125500 +0800">
+		<title lang="zh">中国旅游集团中旅发展启航1331凤凰午间专列</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210125500 +0800" stop="20261210130000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210130000 +0800" stop="20261210132700 +0800">
+		<title lang="zh">凤凰正点播报1300</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210132700 +0800" stop="20261210140000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210140000 +0800" stop="20261210142700 +0800">
+		<title lang="zh">凤凰正点播报1400</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210142700 +0800" stop="20261210143000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210143000 +0800" stop="20261210150000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210150000 +0800" stop="20261210155700 +0800">
+		<title lang="zh">凤凰正点播报1500</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210155700 +0800" stop="20261210160000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210160000 +0800" stop="20261210165700 +0800">
+		<title lang="zh">凤凰正点播报1600</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210165700 +0800" stop="20261210170000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210170000 +0800" stop="20261210172700 +0800">
+		<title lang="zh">凤凰正点播报1700</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210172700 +0800" stop="20261210173000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210173000 +0800" stop="20261210180000 +0800">
+		<title lang="zh">金石财经</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210180000 +0800" stop="20261210182700 +0800">
+		<title lang="zh">阳光保险凤凰焦点新闻1800</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210182700 +0800" stop="20261210183000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210183000 +0800" stop="20261210190000 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210190000 +0800" stop="20261210195700 +0800">
+		<title lang="zh">赛轮轮胎华闻大直播</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210195700 +0800" stop="20261210200000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210200000 +0800" stop="20261210202700 +0800">
+		<title lang="zh">阳光保险凤凰焦点新闻2000</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210202700 +0800" stop="20261210203000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210203000 +0800" stop="20261210210000 +0800">
+		<title lang="zh">临工集团凤凰财经日报</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210210000 +0800" stop="20261210215500 +0800">
+		<title lang="zh">时事直通车</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210215500 +0800" stop="20261210220000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210220000 +0800" stop="20261210223000 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210223000 +0800" stop="20261210230000 +0800">
+		<title lang="zh">以岭药业新闻今日谈</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210230000 +0800" stop="20261210232700 +0800">
+		<title lang="zh">阳光保险凤凰焦点新闻2300</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210232700 +0800" stop="20261210233000 +0800">
+		<title lang="zh">凤凰气象站</title>
+	</programme>
+	<programme channel="凤凰资讯" start="20261210233000 +0800" stop="20261210235900 +0800">
+		<title lang="zh">总编辑时间</title>
+	</programme>
 	<channel id="CHC高清电影">
 		<display-name lang="zh">CHC高清电影</display-name>
 	</channel>
-	<programme channel="CHC高清电影" start="20261208000000 +0800" stop="20261208015400 +0800">
-		<title lang="zh">志愿军-浴血和平</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261208015400 +0800" stop="20261208040000 +0800">
-		<title lang="zh">X战警-黑凤凰</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261208040000 +0800" stop="20261208051400 +0800">
-		<title lang="zh">X战警-黑凤凰</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261208051400 +0800" stop="20261208060000 +0800">
-		<title lang="zh">X战警-黑凤凰</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261208060000 +0800" stop="20261208072800 +0800">
-		<title lang="zh">松江往事</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261208072800 +0800" stop="20261208080000 +0800">
-		<title lang="zh">咖啡公社</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261208080000 +0800" stop="20261208090000 +0800">
-		<title lang="zh">咖啡公社</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261208090000 +0800" stop="20261208110700 +0800">
-		<title lang="zh">你好,李焕英</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261208110700 +0800" stop="20261208130200 +0800">
-		<title lang="zh">无罪谋杀-科林尼案</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261208130200 +0800" stop="20261208145900 +0800">
-		<title lang="zh">投名状</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261208145900 +0800" stop="20261208163600 +0800">
-		<title lang="zh">九龙不败</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261208163600 +0800" stop="20261208181200 +0800">
-		<title lang="zh">黄飞鸿之王者之风</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261208181200 +0800" stop="20261208195700 +0800">
-		<title lang="zh">叶问-宗师传奇</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261208195700 +0800" stop="20261208220000 +0800">
-		<title lang="zh">爱很美味</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261208220000 +0800" stop="20261208234300 +0800">
-		<title lang="zh">妈妈</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261208234300 +0800" stop="20261209000000 +0800">
-		<title lang="zh">地狱男爵-血皇后崛起</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209000000 +0800" stop="20261209013300 +0800">
-		<title lang="zh">地狱男爵-血皇后崛起</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209013300 +0800" stop="20261209040000 +0800">
-		<title lang="zh">图鲁·莱卡</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209040000 +0800" stop="20261209045300 +0800">
-		<title lang="zh">图鲁·莱卡</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209045300 +0800" stop="20261209060000 +0800">
-		<title lang="zh">图鲁·莱卡</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209060000 +0800" stop="20261209080000 +0800">
-		<title lang="zh">美丽心灵</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209080000 +0800" stop="20261209081100 +0800">
-		<title lang="zh">美丽心灵</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209081100 +0800" stop="20261209101100 +0800">
-		<title lang="zh">前任-再见前任</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209101100 +0800" stop="20261209115400 +0800">
-		<title lang="zh">坏孩子</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209115400 +0800" stop="20261209132600 +0800">
-		<title lang="zh">夺宝黑狐岭</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209132600 +0800" stop="20261209152200 +0800">
-		<title lang="zh">血战湘江</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209152200 +0800" stop="20261209165500 +0800">
-		<title lang="zh">广东十虎苏灿之潜龙出世</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209165500 +0800" stop="20261209183300 +0800">
-		<title lang="zh">单程车票</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209183300 +0800" stop="20261209201000 +0800">
-		<title lang="zh">康定情歌</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209201000 +0800" stop="20261209220000 +0800">
-		<title lang="zh">最好的我们</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209220000 +0800" stop="20261209235800 +0800">
-		<title lang="zh">第十一回</title>
-	</programme>
-	<programme channel="CHC高清电影" start="20261209235800 +0800" stop="20261210000000 +0800">
+	<programme channel="CHC高清电影" start="20261210000000 +0800" stop="20261210012600 +0800">
 		<title lang="zh">流浪猫鲍勃-鲍勃的礼物</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261210012600 +0800" stop="20261210040000 +0800">
+		<title lang="zh">扎西1935</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261210040000 +0800" stop="20261210044600 +0800">
+		<title lang="zh">扎西1935</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261210044600 +0800" stop="20261210060000 +0800">
+		<title lang="zh">扎西1935</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261210060000 +0800" stop="20261210080000 +0800">
+		<title lang="zh">谍影重重Ⅳ</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261210080000 +0800" stop="20261210081000 +0800">
+		<title lang="zh">谍影重重Ⅳ</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261210081000 +0800" stop="20261210093900 +0800">
+		<title lang="zh">大王派我来巡山</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261210093900 +0800" stop="20261210111600 +0800">
+		<title lang="zh">重返·狼群</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261210111600 +0800" stop="20261210130600 +0800">
+		<title lang="zh">师父</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261210130600 +0800" stop="20261210151000 +0800">
+		<title lang="zh">铁道英雄</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261210151000 +0800" stop="20261210165500 +0800">
+		<title lang="zh">二哥来了怎么办</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261210165500 +0800" stop="20261210183800 +0800">
+		<title lang="zh">谁hold住谁</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261210183800 +0800" stop="20261210201600 +0800">
+		<title lang="zh">双鱼陨石</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261210201600 +0800" stop="20261210220000 +0800">
+		<title lang="zh">来电狂响</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261210220000 +0800" stop="20261210234500 +0800">
+		<title lang="zh">飞不起来的童年</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261210234500 +0800" stop="20261211000000 +0800">
+		<title lang="zh">铁血江桥</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261211000000 +0800" stop="20261211012100 +0800">
+		<title lang="zh">铁血江桥</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261211012100 +0800" stop="20261211040000 +0800">
+		<title lang="zh">关于我妈的一切</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261211040000 +0800" stop="20261211044100 +0800">
+		<title lang="zh">关于我妈的一切</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261211044100 +0800" stop="20261211060000 +0800">
+		<title lang="zh">关于我妈的一切</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261211060000 +0800" stop="20261211074900 +0800">
+		<title lang="zh">师父</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261211074900 +0800" stop="20261211080000 +0800">
+		<title lang="zh">捍卫者</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261211080000 +0800" stop="20261211093800 +0800">
+		<title lang="zh">捍卫者</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261211093800 +0800" stop="20261211113100 +0800">
+		<title lang="zh">照相师</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261211113100 +0800" stop="20261211140100 +0800">
+		<title lang="zh">长津湖之水门桥</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261211140100 +0800" stop="20261211154500 +0800">
+		<title lang="zh">武林怪兽</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261211154500 +0800" stop="20261211173900 +0800">
+		<title lang="zh">谍影重重</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261211173900 +0800" stop="20261211193900 +0800">
+		<title lang="zh">大路朝天2019版</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261211193900 +0800" stop="20261211220000 +0800">
+		<title lang="zh">志愿军-雄兵出击</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261211220000 +0800" stop="20261211235000 +0800">
+		<title lang="zh">这个杀手不太冷静</title>
+	</programme>
+	<programme channel="CHC高清电影" start="20261211235000 +0800" stop="20261212000000 +0800">
+		<title lang="zh">地狱男爵-血皇后崛起</title>
 	</programme>
 </tv>
